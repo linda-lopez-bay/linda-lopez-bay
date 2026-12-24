@@ -3,7 +3,7 @@
 Egresada de **Ingeniería Mecatrónica** de la Universidad de Sonora (promedio 95.7), en Hermosillo, Sonora.
 Me enfoco en **automatización industrial**, **diseño mecánico CAD** y **manufactura CNC**, y uso **Python** para conectar las máquinas con los datos.
 
-- 🏭 Practicante de Mantenimiento en **Martinrea** (2026): prototipos con PLC Siemens y Python para detectar fallas y reducir tiempos muertos en producción.
+- 🏭 Practicante de Mantenimiento en **Martinrea** (2026): prototipos con PLC Siemens, Python (Flask) y Snap7 para detectar fallas y reducir tiempos muertos en producción.
 - 🥇 1er lugar local y **Global Nominee**: NASA International Space Apps Challenge 2026 (Field Shift).
 - 🥇 1er lugar: Jóvenes Impulsando la Industria 2025, reto TE Connectivity.
 - 🏅 9° lugar: AI Smart Electronic Design (AI-SED) 2026 (K-VAG).
