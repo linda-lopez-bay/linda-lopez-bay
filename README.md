@@ -11,11 +11,11 @@ Me enfoco en **automatización industrial**, **diseño mecánico CAD** y **manuf
 
 ### 🛠️ Herramientas
 
-- **Automatización:** PLC Siemens (TIA Portal) · Allen-Bradley (RSLogix) · CODESYS · HMI
-- **Diseño y manufactura:** SolidWorks · CAMWorks · Programación CNC (código G) · Impresión 3D
-- **Electrónica:** ESP32 · Raspberry Pi · Proteus
-- **Programación y datos:** Python · Jupyter · Flask · TypeScript · Excel/VBA · Power BI
-- **Mejora continua:** Lean Manufacturing · TPM · OEE · 5S · Kaizen
+- **Automatización:** PLC Siemens (TIA Portal), Allen-Bradley (RSLogix), CODESYS, HMI
+- **Diseño y manufactura:** SolidWorks, CAMWorks, Programación CNC (código G), Impresión 3D
+- **Electrónica:** ESP32, Raspberry Pi, Proteus
+- **Programación y datos:** Python, Jupyter, Flask, TypeScript, Excel/VBA, Power BI
+- **Mejora continua:** Lean Manufacturing, TPM, OEE, 5S, Kaizen
 
 ### 📌 Proyectos destacados
 
